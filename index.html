@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Birthday Mission</title>
+<style>
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background: radial-gradient(circle at top, #1a1a2e, #000);
+font-family: Arial;
+color:white;
+text-align:center;
+}
+
+.card{
+background: rgba(255,255,255,0.05);
+padding:40px;
+border-radius:20px;
+backdrop-filter: blur(10px);
+box-shadow:0 20px 40px rgba(0,0,0,0.5);
+}
+
+button{
+padding:15px 35px;
+font-size:18px;
+border:none;
+border-radius:12px;
+cursor:pointer;
+background: linear-gradient(45deg,#ff4e50,#f9d423);
+color:white;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+<h1>🎂 Birthday Puzzle Mission</h1>
+<p>Only Bushi Kutty can unlock the surprise.</p>
+
+<button onclick="startPuzzle()">Start Challenge</button>
+</div>
+
+<script>
+function startPuzzle(){
+window.open("https://puzzel.org/en/jigsaw/play?p=-OmA-sRQkNjEswdeUU7U","_blank");
+}
+</script>
+
+</body>
+</html>
